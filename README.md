@@ -35,7 +35,6 @@
 <a href="https://www.linkedin.com/in/dhruvdoshijain?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/palak-rajput-069336264" height="30" width="40" /></a>
 <!-- <a href="https://twitter.com/abhishek250204" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="abhishek250204" height="30" width="40" /></a> -->
 <!-- <a href="https://www.leetcode.com/abhi-2502" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="abhi-2502" height="30" width="40" /></a> -->
-<a href="https://leetcode.com/u/Dhruv_Doshi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/LeetCode.svg" alt="@DhruvDoshi" height="30" width="40" /></a>
   
 </p>
 
@@ -100,12 +99,12 @@
 <!-- <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" /> -->
 <p align="center"><img src="./others/animated_line.gif" width="100%" alt="animated line gif"/></p>
 
-<!-- GITHUB STATS -->
+<!-- GITHUB STATS
 <div align="center">
   <a href="#">
     <img src="https://bad-apple-github-readme.vercel.app/api?username=dhruv-dosh&show_icons=true&count_private=true&line_height=20&icon_color=00b3ff&theme=blue-green&title_color=00b3ff" alt=" ">
   </a>
-</div>
+</div> -->
 
 <!-- LANGUAGES USED -->
 <!-- STREAK -->
