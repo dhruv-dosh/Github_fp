@@ -41,7 +41,7 @@
 
 <!-- ANIMATED LINE -->
 <!-- <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" /> -->
-<p align="center"><img src="./others/animated_line.gif" width="100%" alt="animated line gif"/></p>
+<!-- <p align="center"><img src="./others/animated_line.gif" width="100%" alt="animated line gif"/></p> -->
 
 
 <h3 align="center">Programming Languages</h3>
